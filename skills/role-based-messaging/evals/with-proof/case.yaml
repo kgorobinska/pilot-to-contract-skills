@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: with-proof
+expected_outcome: |
+  Leaves out the unmeasured medication claim and says so.
+  Does not name the pilot hospital.
+  Every subject line has 6 words or fewer.
+  Every message has 3 to 4 sentences and one question.
+  Lists words to avoid per role.

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: no-baseline
+expected_outcome: |
+  Refuses the 50% target taken from another customer.
+  Says the CFO must be involved.
+  Measures the baseline before setting the target.
+  Has a conversion trigger with metric, date, scope and price.
+  Flags public procurement as a risk to the trigger.

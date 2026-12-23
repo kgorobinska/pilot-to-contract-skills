@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: weak-result
+expected_outcome: |
+  States that the pilot missed its 30% target.
+  Leaves out the unmeasured health outcomes claim.
+  Labels the outside wage figure as an assumption.
+  Warns that automatically processed claims save no handler time.
+  Uses low, base and high side by side.

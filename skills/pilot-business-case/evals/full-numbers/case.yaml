@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: full-numbers
+expected_outcome: |
+  All figures are correct when recalculated.
+  Shows a case that loses money, unprompted.
+  Keeps one-off and yearly costs apart.
+  Says freed time is not the same as cash.
+  Uses low, base and high side by side.

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: before-pilot
+expected_outcome: |
+  Does not predict a saving as if it were a result.
+  Calculates the break-even correctly (about 0.32 minutes per letter, or 8% of sorting time, at full use).
+  Says or asks whether some letters are already sorted automatically.
+  Turns the break-even into a target or design for the pilot.
+  Says whether the value is cash or capacity.
+  Whole reply is under 700 words.

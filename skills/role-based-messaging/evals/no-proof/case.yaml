@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: no-proof
+expected_outcome: |
+  Invents no proof or customers.
+  Says openly that the company is new.
+  Every message has 3 to 4 sentences and one question.
+  Lists words to avoid per role.

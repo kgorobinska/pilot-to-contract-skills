@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: stalled-deal
+expected_outcome: |
+  Names the unanswered hosting question as the likely cause.
+  Says the budget owner is missing.
+  Questions whether the friendly contact is a real champion.
+  Includes the works council.
+  Gives cares about, fears and proof needed for each role.

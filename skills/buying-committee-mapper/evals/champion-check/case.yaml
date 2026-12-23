@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: champion-check
+expected_outcome: |
+  Says she is probably not the person who signs EUR 180k, or that this is unconfirmed.
+  Recognises her unprompted actions as evidence that she may be a real champion.
+  Names drug safety (pharmacovigilance) or quality as a role that could block.
+  Gives the exact question or request to find the budget owner.
+  Invents no name for any person.
+  Whole reply is under 800 words.

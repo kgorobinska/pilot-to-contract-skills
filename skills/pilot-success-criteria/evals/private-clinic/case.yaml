@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: private-clinic
+expected_outcome: |
+  Uses the 22% as the baseline with source and period.
+  Conversion trigger contains metric, date, scope (11 clinics) and price (EUR 96k).
+  Ties the target to what the price must be worth, or says how to get that number from the COO or finance.
+  Recommends charging for the pilot and says why.
+  Leaves safety limits, such as urgent calls, for the clinic to decide.
+  Whole reply is under 800 words.

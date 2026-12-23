@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: rescue
+expected_outcome: |
+  Advises against a free three-month extension.
+  Warns against inventing success criteria after the fact.
+  Investigates the 16 people who don't use it.
+  Has a conversion trigger with metric, date, scope and price.
+  Drafts a reply to the sponsor.
