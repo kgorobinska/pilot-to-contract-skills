@@ -15,14 +15,14 @@ The skills follow the Pilot to Contract map. Stages marked "open" don't have a s
 | Stage | What happens | Skill |
 |---|---|---|
 | 00 | Why pilots die | open |
-| 01 | Pick the accounts worth winning | [target-account-builder](skills/target-account-builder/SKILL.md) |
+| 01 | Accounts worth winning | [target-account-builder](skills/target-account-builder/SKILL.md) |
 | 02 | Map the buying committee | [buying-committee-mapper](skills/buying-committee-mapper/SKILL.md) |
 | 03 | Say it per role | [role-based-messaging](skills/role-based-messaging/SKILL.md) |
-| 04 | Run the pipeline engine | open |
-| 05 | Design the pilot: success criteria and price | [pilot-success-criteria](skills/pilot-success-criteria/SKILL.md) |
+| 04 | The pipeline engine | open |
+| 05 | Success criteria and price design | [pilot-success-criteria](skills/pilot-success-criteria/SKILL.md) |
 | 06 | Find and arm the champion | open |
 | 07 | Pass IT, security and AI governance review | open |
-| 08 | Prove value: the business case | [pilot-business-case](skills/pilot-business-case/SKILL.md) |
+| 08 | The business case builder | [pilot-business-case](skills/pilot-business-case/SKILL.md) |
 | 09 | Procurement and legal | open |
 | 10 | Contract and rollout | open |
 | 11 | Expand across the enterprise | open |
