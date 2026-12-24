@@ -38,7 +38,7 @@ If the request answers most of these, write now and put open questions at the en
 | A feature or promise the user never mentioned | Keep it out of the message. If it would make the message stronger, such as "a doctor signs every summary" or "I can send the timing method", write it as a ready sentence under **Stronger if true**. |
 | Contradicted by the user's own numbers ("twice as fast" for 45 to 30 minutes) | Correct it, show the sum, and give the true version |
 
-2. **Read [references/role-language.md](references/role-language.md)** for each role's worry, trusted proof and off-putting words.
+2. **Read [references/role-language.md](references/role-language.md)** for each role's worry, trusted proof and off-putting words. If you can't open the file, work these out from the role and say they are guesses.
 3. **Open with their situation,** as they would describe it to a colleague. Facts about it that you can't know are written as common experience or as a question, never as a claim about their hospital.
 4. **Give one proof point, read for that role.** Time saved is workload to a clinician and capacity to a CFO. Turn it into their unit where the arithmetic is safe, and show it: 14 minutes saved × 1,000 summaries is about 230 hours.
 5. **Ask for one thing that costs little and gives something back.** A question they can answer from memory, or an offer of something useful to them whether or not they buy. The best question also tells the user something they need for the next step: volumes, how the review works, which documents are required. "Which would you like to read first?" tells them nothing.

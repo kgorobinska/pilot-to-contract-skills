@@ -3,7 +3,7 @@
 Free, practical skills for the hardest part of selling AI to enterprise buyers: getting from first meeting to signed contract. Healthcare first, useful anywhere buying committees are complex.
 
 Each skill works two ways:
-- **As a Claude skill:** Claude follows it step by step.
+- **As an AI skill:** your assistant follows it step by step. The skills use the open [Agent Skills](https://agentskills.io) format, so they aren't tied to one AI model.
 - **As a plain playbook:** read the `SKILL.md` and use it yourself.
 
 Written by **Oksana Meier**.
@@ -30,17 +30,25 @@ The skills follow the Pilot to Contract map. Stages marked "open" don't have a s
 
 ## How to use a skill
 
-**Claude Code:** copy a skill folder into `~/.claude/skills/` (for all projects) or `.claude/skills/` in a project. Claude picks it up when your request matches its description.
+Copy the whole skill folder, not only `SKILL.md`, because some skills use extra files. The assistant picks a skill when your request matches its description.
 
-**Claude apps:** zip a skill folder and upload it as a skill in your Claude settings.
+| Tool | Where the skill folder goes |
+|---|---|
+| Codex | `~/.agents/skills/`, or `.agents/skills/` in a project ([docs](https://developers.openai.com/codex/skills)) |
+| OpenClaw | `~/.agents/skills/`, or `skills/` in your workspace ([docs](https://docs.openclaw.ai/tools/skills)) |
+| Grok Build | `~/.agents/skills/` or `~/.grok/skills/`, or `.grok/skills/` in a project ([docs](https://docs.grok.com/build/features/skills-plugins-marketplaces)) |
+| Claude Code | `~/.claude/skills/`, or `.claude/skills/` in a project |
+| Claude apps | Zip the folder and upload it as a skill ([steps](https://support.claude.com/en/articles/12512180-use-skills-in-claude)) |
 
-**Any other tool, or no tool:** open the `SKILL.md` and follow it as a checklist.
+**Any other AI chat, such as Grok or ChatGPT:** attach or paste `SKILL.md` and the files in its `references/` folder, then write your request. The calculation script is optional, because the formulas are in the skill.
+
+**No AI:** open the `SKILL.md` and follow it as a checklist.
 
 ## Principles behind every skill
 
 - **No invented facts.** If information is missing, the skill says "unknown" or "[proof needed]" and lists its assumptions.
 - **The customer's numbers first.** Targets and business cases come from the buyer's own baseline.
-- **Personal data stays out.** The skills tell Claude not to ask for personal data (PII) and to use roles instead of names. They can't stop you from pasting it, so never enter patient data, and remove names, contact details and other personal data from anything you share.
+- **Personal data stays out.** The skills tell the assistant not to ask for personal data (PII) and to use roles instead of names. They can't stop you from pasting it, so never enter patient data, and remove names, contact details and other personal data from anything you share.
 
 ## Feedback
 

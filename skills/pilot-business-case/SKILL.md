@@ -22,7 +22,7 @@ A CFO looks for the weak number first. A good page shows it before they find it,
 
 If the request has the pilot result and the volume, build the case now and label gaps as assumptions. Ask first, with at most three questions, only when one of those two is missing.
 
-- **No pilot yet?** Don't predict savings, not even as "scenarios". Work out the break-even: the result a pilot must reach to cover the price. Run the script with `--break-even-only`, show the saving needed at 100%, 75% and 50% adoption, and propose the 75% row as the pilot's target, "to confirm once we know the manual volume". Tell the user to check that the product can reach it before sending. Lead with a message the user can send. Round targets up, never down, so that meeting the target really covers the price. The message states what must be true for the price to pay off, without advising the buyer against it.
+- **No pilot yet?** Don't predict savings, not even as "scenarios". Work out the break-even: the result a pilot must reach to cover the price. Run the script with `--break-even-only`, or use the break-even formula below, and show the saving needed at 100%, 75% and 50% adoption, and propose the 75% row as the pilot's target, "to confirm once we know the manual volume". Tell the user to check that the product can reach it before sending. Lead with a message the user can send. Round targets up, never down, so that meeting the target really covers the price. The message states what must be true for the price to pay off, without advising the buyer against it.
 - **Given a finished case to check?** Recalculate it, fix it, and say in at most four lines what a CFO would have caught.
 
 **Filling gaps:**
@@ -54,6 +54,8 @@ If the request has the pilot result and the volume, build the case now and label
 - **Net annual value** = annual value − yearly cost
 - **First-year net** = net annual value − one-off cost
 - **Payback in months** = one-off cost ÷ net annual value × 12. If net value is zero or less, write "does not pay back". If one-off costs are unknown, write "not known yet".
+- **Break-even minutes per unit** = yearly cost ÷ (volume × adoption × hourly cost) × 60
+- **Break-even adoption** = yearly cost ÷ annual value at 100% adoption
 
 | Scenario | Effect | Adoption |
 |---|---|---|

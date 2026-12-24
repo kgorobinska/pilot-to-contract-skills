@@ -27,7 +27,7 @@ If the request already answers most of these, draft the map now and put open que
 ## Steps
 
 1. **If a deal has stalled, diagnose first.** Look for the last open request, who owns it and what the user still owes them. An unanswered question is more common than a hidden enemy. Name one other possible cause, and the one question whose answer tells the two apart. If the user owes something, the first action is to deliver it, not to ask for a meeting. If the fact isn't in the request, leave one bracket and offer a date instead. Tell the friendly contact the same day. They can often say within the hour who holds the file.
-2. **Load the role set** for this buyer from [references/role-sets.md](references/role-sets.md). Drop a role if this product doesn't touch its work, if the price is far below its level, or if another row already covers it. Merge two roles that check the same thing. Add a role the product makes necessary, such as drug safety for anything that reads adverse events.
+2. **Load the role set** for this buyer from [references/role-sets.md](references/role-sets.md). If you can't open the file, list the roles typical for this buyer and mark them "Check". Drop a role if this product doesn't touch its work, if the price is far below its level, or if another row already covers it. Merge two roles that check the same thing. Add a role the product makes necessary, such as drug safety for anything that reads adverse events.
 3. **Mark each role's status:**
    - **Confirmed:** the user knows the person
    - **Likely:** the role is typical here, or a name is known, but nobody has been met

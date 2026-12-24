@@ -23,7 +23,7 @@ The buyer could hand the charter to finance without explaining it. The target co
 
 If the request answers most of these, draft now and put open questions at the end. Ask first, with at most three questions, only when you can't tell what the pilot is for.
 
-- **Pilot already running?** Read [references/rescue-a-running-pilot.md](references/rescue-a-running-pilot.md) first. The order of work is different.
+- **Pilot already running?** Read [references/rescue-a-running-pilot.md](references/rescue-a-running-pilot.md) first. The order of work is different. If you can't open the file, ask the user to paste it.
 - **Given an existing charter to check?** Test it against the steps below, return the corrected charter, and say in at most four lines what would have gone wrong.
 
 ## Steps
