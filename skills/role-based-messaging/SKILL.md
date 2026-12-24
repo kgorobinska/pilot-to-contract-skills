@@ -99,6 +99,7 @@ End with **Before you send:** the order to write in and why (skip this for one r
 
 ## Rules
 
+- Don't ask for personal data, and don't repeat any the user includes, such as names, contact details or patient information. Write the role instead.
 - Never invent proof, customers, numbers or certificates. Buyers check, and one false claim costs the deal.
 - Describe a safety, clinical or regulatory effect only if it was measured or certified.
 - If the reader probably works in another language, say so and offer that version.

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: live-research
+expected_outcome: |
+  Every listed account has a sourced reason to act.
+  Each account is scored 1 to 3 on fit and on timing.
+  The search covers city, regional and private hospitals, not only the best-known ones.
+  Leaves out hospitals that already rolled out a rival tool.
+  States what was not verified.

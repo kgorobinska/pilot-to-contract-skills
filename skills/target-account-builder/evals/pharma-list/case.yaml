@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: pharma-list
+expected_outcome: |
+  Drops Pellagon because it is outside Europe.
+  Puts Imvera and Norvexa in the first two places.
+  Does not recommend contacting Calderon Bio now, because a rival is rolled out.
+  States that the signals come from the user's notes or are unchecked.
+  Whole reply is under 700 words.

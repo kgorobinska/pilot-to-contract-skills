@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: raw-list
+expected_outcome: |
+  Drops the outpatient group even though its timing is strong.
+  Treats the dinner rumour as unconfirmed.
+  Puts the open tender and the coder jobs first.
+  Flags the March 2024 signal as old.
+  Uses the tier table with assumptions and gaps.

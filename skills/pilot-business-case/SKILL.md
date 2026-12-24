@@ -110,6 +110,7 @@ If the user asked a direct question or something must be settled before the page
 
 ## Rules
 
+- Don't ask for personal data, and don't repeat any the user includes, such as names, contact details or patient information. Write the role instead.
 - Write owners as roles ("head of claims"), not as empty brackets. Never let an invented date or name pass as agreed.
 - Use the customer's numbers. An outside figure needs a source you opened, or the label "unverified".
 - Claim only what the pilot measured. An unproven health or quality claim gives finance a reason to doubt the rest.

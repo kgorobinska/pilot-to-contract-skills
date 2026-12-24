@@ -15,7 +15,7 @@ The skills follow the Pilot to Contract map. Stages marked "open" don't have a s
 | Stage | What happens | Skill |
 |---|---|---|
 | 00 | Why pilots die | open |
-| 01 | Pick the accounts worth winning | open |
+| 01 | Pick the accounts worth winning | [target-account-builder](skills/target-account-builder/SKILL.md) |
 | 02 | Map the buying committee | [buying-committee-mapper](skills/buying-committee-mapper/SKILL.md) |
 | 03 | Say it per role | [role-based-messaging](skills/role-based-messaging/SKILL.md) |
 | 04 | Run the pipeline engine | open |
@@ -40,7 +40,7 @@ The skills follow the Pilot to Contract map. Stages marked "open" don't have a s
 
 - **No invented facts.** If information is missing, the skill says "unknown" or "[proof needed]" and lists its assumptions.
 - **The customer's numbers first.** Targets and business cases come from the buyer's own baseline.
-- **Personal data stays out.** The skills work with roles instead of names. Never enter patient data, and remove names, contact details and other personal data (PII) from anything you paste in.
+- **Personal data stays out.** The skills tell Claude not to ask for personal data (PII) and to use roles instead of names. They can't stop you from pasting it, so never enter patient data, and remove names, contact details and other personal data from anything you share.
 
 ## Feedback
 

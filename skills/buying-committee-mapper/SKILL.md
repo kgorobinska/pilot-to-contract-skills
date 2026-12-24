@@ -76,6 +76,7 @@ The deal probably stopped at the budget meeting, where nobody you know was speak
 
 ## Rules
 
+- Don't ask for personal data, and don't repeat any the user includes, such as names, contact details or patient information. Write the role instead.
 - Never invent names, titles of real people or approval limits. Write the role and how to find out.
 - Treat "cares about" and "fears" as guesses until someone says them. Reps who present guesses as knowledge lose trust in the first meeting.
 - Bring security, privacy and governance in early. A blocker found late can stall a deal that was going well.
