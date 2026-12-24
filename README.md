@@ -6,15 +6,15 @@ Each skill works two ways:
 - **As a Claude skill:** Claude follows it step by step.
 - **As a plain playbook:** read the `SKILL.md` and use it yourself.
 
-Written by **Oksana Meier**. A companion to the upcoming Pilot to Contract newsletter. More skills may be added over time.
+Written by **Oksana Meier**.
 
 ## The map
 
-The skills follow the Pilot to Contract map. Stages marked "open" don't have a skill yet.
+The skills follow the Pilot to Contract map. Stages marked "open" don't have a skill.
 
 | Stage | What happens | Skill |
 |---|---|---|
-| 00 | Why pilots die | open (newsletter topic) |
+| 00 | Why pilots die | open |
 | 01 | Pick the accounts worth winning | open |
 | 02 | Map the buying committee | [buying-committee-mapper](skills/buying-committee-mapper/SKILL.md) |
 | 03 | Say it per role | [role-based-messaging](skills/role-based-messaging/SKILL.md) |
@@ -40,7 +40,7 @@ The skills follow the Pilot to Contract map. Stages marked "open" don't have a s
 
 - **No invented facts.** If information is missing, the skill says "unknown" or "[proof needed]" and lists its assumptions.
 - **The customer's numbers first.** Targets and business cases come from the buyer's own baseline.
-- **Short and checkable.** One page, with sources and math shown.
+- **Personal data stays out.** The skills work with roles instead of names. Never enter patient data, and remove names, contact details and other personal data (PII) from anything you paste in.
 
 ## Feedback
 
